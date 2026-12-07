@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/mattt/llama.swift",
       "state" : {
-        "revision" : "716419d4d7aa542fce301e809cde7234c68ddbc6",
-        "version" : "2.10549.0"
+        "revision" : "a17044d223d71e6bcb5e79e7b701d5280a5119e0",
+        "version" : "3.1.1"
       }
     }
   ],
